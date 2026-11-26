@@ -1,0 +1,24 @@
+adc_dmaf7(2)/commontables.o: \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\CommonTables\CommonTables.c \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\CommonTables\arm_common_tables.c \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_types.h \
+  ..\Drivers\CMSIS\Include\cmsis_compiler.h \
+  D:\danpianji\Keil_v5\ARM\ARMCLANG\Bin\..\include\stdint.h \
+  ..\Drivers\CMSIS\Include\cmsis_armclang.h \
+  D:\danpianji\Keil_v5\ARM\ARMCLANG\Bin\..\include\arm_compat.h \
+  D:\danpianji\Keil_v5\ARM\ARMCLANG\Bin\..\include\arm_acle.h \
+  D:\danpianji\Keil_v5\ARM\ARMCLANG\Bin\..\include\string.h \
+  D:\danpianji\Keil_v5\ARM\ARMCLANG\Bin\..\include\math.h \
+  D:\danpianji\Keil_v5\ARM\ARMCLANG\Bin\..\include\float.h \
+  D:\danpianji\Keil_v5\ARM\ARMCLANG\Bin\..\include\limits.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_common_tables.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\fast_math_functions.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_memory.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\none.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\utils.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\basic_math_functions.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\CommonTables\arm_const_structs.c \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_const_structs.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\transform_functions.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\complex_math_functions.h \
+  D:\danpianji\Keil_v5\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\CommonTables\arm_mve_tables.c
