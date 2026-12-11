@@ -1,5 +1,5 @@
 version: "4.1"
-name: Program
+name: PMSM5_FMC
 type: ARM
 deviceName: null
 packDir: null
@@ -100,7 +100,7 @@ outDir: build
 miscInfo:
   uid: 3a6806dafd725c74de7991bc1f6fd18f
 targets:
-  ADC_DMAf7(2):
+  PMSM5_FMC:
     cppPreprocessAttrs:
       defineList:
         - USE_HAL_DRIVER
@@ -111,8 +111,8 @@ targets:
         - ../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy
         - ../Drivers/CMSIS/Device/ST/STM32F7xx/Include
         - ../Drivers/CMSIS/Include
-        - ../../../MDK5v3/ARM/CMSIS/5.7.0/CMSIS/Include
-        - ../../../keil/ARM/ARMCC/include
+        - E:/MDK5v3/ARM/CMSIS/5.7.0/CMSIS/Include
+        - E:/keil/ARM/ARMCC/include
         - ../Encoder
         - ../BLE
         - ../Protocol
@@ -130,7 +130,7 @@ targets:
         - .
         - ../Include
         - .cmsis/include
-        - RTE/_ADC_DMAf7(2)
+        - RTE/_PMSM5_FMC
       libList: []
     excludeList: []
     settings:

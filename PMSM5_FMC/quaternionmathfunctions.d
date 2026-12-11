@@ -1,0 +1,24 @@
+pmsm5_fmc/quaternionmathfunctions.o: \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\QuaternionMathFunctions.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\arm_quaternion_norm_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\quaternion_math_functions.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_types.h \
+  ..\Drivers\CMSIS\Include\cmsis_compiler.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\stdint.h \
+  ..\Drivers\CMSIS\Include\cmsis_armclang.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\arm_compat.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\arm_acle.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\string.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\math.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\float.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\limits.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_memory.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\none.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\utils.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\arm_quaternion_inverse_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\arm_quaternion_conjugate_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\arm_quaternion_normalize_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\arm_quaternion_product_single_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\arm_quaternion_product_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\arm_quaternion2rotation_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\QuaternionMathFunctions\arm_rotation2quaternion_f32.c

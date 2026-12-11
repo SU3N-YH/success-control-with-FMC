@@ -15,6 +15,6 @@
 
 version: "2.1"
 options:
-    ADC_DMAf7(2):
+    PMSM5_FMC:
         files: {}
         virtualPathFiles: {}

@@ -1,0 +1,25 @@
+pmsm5_fmc/supportfunctionsf16.o: \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\SupportFunctionsF16.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\arm_copy_f16.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\support_functions_f16.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_types_f16.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_types.h \
+  ..\Drivers\CMSIS\Include\cmsis_compiler.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\stdint.h \
+  ..\Drivers\CMSIS\Include\cmsis_armclang.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\arm_compat.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\arm_acle.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\string.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\math.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\float.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\limits.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_memory.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\none.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\utils.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\arm_fill_f16.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\arm_f16_to_q15.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\arm_f16_to_float.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\arm_q15_to_f16.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\arm_float_to_f16.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\arm_weighted_sum_f16.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SupportFunctions\arm_barycenter_f16.c

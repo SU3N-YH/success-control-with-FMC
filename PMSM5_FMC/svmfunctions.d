@@ -1,0 +1,25 @@
+pmsm5_fmc/svmfunctions.o: \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\SVMFunctions.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\arm_svm_linear_init_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\svm_functions.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_types.h \
+  ..\Drivers\CMSIS\Include\cmsis_compiler.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\stdint.h \
+  ..\Drivers\CMSIS\Include\cmsis_armclang.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\arm_compat.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\arm_acle.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\string.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\math.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\float.h \
+  S:\Keil\ARM\ARMCLANG\Bin\..\include\limits.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\arm_math_memory.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\none.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\utils.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Include\dsp\svm_defines.h \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\arm_svm_linear_predict_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\arm_svm_polynomial_init_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\arm_svm_polynomial_predict_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\arm_svm_rbf_init_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\arm_svm_rbf_predict_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\arm_svm_sigmoid_init_f32.c \
+  S:\Keil\ARM\CMSIS\5.9.0\CMSIS\DSP\Source\SVMFunctions\arm_svm_sigmoid_predict_f32.c
